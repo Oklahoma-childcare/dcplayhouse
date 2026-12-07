@@ -1,0 +1,20 @@
+{
+  "name": "D & C Playhouse",
+  "address": "6605 E. 93rd Street, Tulsa, OK 74133",
+  "city": "Tulsa, Oklahoma",
+  "phone": "918-218-5265",
+  "tel": "+19182185265",
+  "email": "learnandplayacademytulsa@gmail.com",
+  "director": "Danielle Wiley",
+  "license": "K830057601",
+  "hours": "6:30 AM \u2013 6:00 PM",
+  "quality": "4-star",
+  "subsidy": true,
+  "dropIn": true,
+  "yearRound": true,
+  "source": "https://ccl.dhs.ok.gov/providers/K830057601",
+  "maps": "https://www.google.com/maps/search/?api=1&query=6605+E+93rd+Street+Tulsa+OK+74133",
+  "domain": "",
+  "capacity": 60,
+  "facebook": "https://www.facebook.com/p/DC-Learn-and-Play-Academy-61550874440799/"
+}
